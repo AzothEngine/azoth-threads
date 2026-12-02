@@ -1,0 +1,339 @@
+# Azoth Commercial License
+
+Version 1.0. Copyright (c) 2026 Ian Pike.
+
+This Azoth Commercial License (this "License") sets out the standard terms on
+which the copyright holders of the Azoth engine and of the Azoth libraries and
+tools (together, the "Software"), Ian Pike (each a
+"Licensor", and together the "Licensors"), license the Software for building and
+shipping closed source products. This License applies to you only when a written
+agreement signed by the Licensors, or by an authorized representative acting on
+their behalf, grants it to you, and it then forms part of that agreement.
+Downloading, copying, installing, or using the Software does not by itself grant
+you any rights under this License.
+
+PLEASE READ THIS LICENSE CAREFULLY. IT INCLUDES A DISCLAIMER OF WARRANTIES
+(SECTION 13), A LIMITATION OF LIABILITY (SECTION 14), AND AN INDEMNIFICATION
+OBLIGATION (SECTION 15) THAT TOGETHER LIMIT THE LICENSORS' LIABILITY TO YOU AND
+ALLOCATE RISK TO YOU.
+
+## 1. Definitions
+
+"Licensee", "you", and "your" mean the individual or legal entity exercising
+rights under this License, together with all entities that control, are
+controlled by, or are under common control with that entity.
+
+"Software" means the Azoth engine and the Azoth libraries and tools, as provided
+to you by the Licensors under this License, in source or object form, including any updates and upgrades the
+Licensors provide. The Software does not include Your Modifications.
+
+"Your Modifications" means changes, additions, or derivative works that you, or
+someone acting on your behalf, make to the Software.
+
+"Product" means a software application, game, tool, or network service that
+incorporates, links to, embeds, or is distributed together with the Software or a
+modified version of the Software.
+
+"Distribute" means to provide or make a copy of a Product available to any third
+party, or to make a Product's functionality available to any third party over a
+network.
+
+"Product Revenue" means the gross revenue attributable to a Product over that
+Product's lifetime, before deduction of platform, store, publisher, distributor,
+payment processing, or similar fees, including sales to end users, in-application
+purchases, subscriptions, downloadable content, advertising revenue attributable
+to that Product, and any advance or crowdfunding proceeds received for that
+Product.
+
+Product Revenue does not include taxes you collect and remit, such as sales tax or
+value added tax, refunds, chargebacks, or returns that you actually credit, or
+equity or debt investment in your business that is not tied to access to a
+specific Product.
+
+Advances and crowdfunding proceeds are counted when you receive them, but later
+Product sales are not counted again to the extent they are actually applied to
+recoup amounts already included in Product Revenue.
+
+Product Revenue is measured separately for each Product. You may not divide,
+rename, clone, bundle, unbundle, restructure, distribute through affiliates, or
+otherwise arrange a Product or related Products primarily to avoid or reduce
+royalties.
+
+"Revenue Threshold" means one million United States dollars (USD 1,000,000) in
+lifetime Product Revenue for a Product.
+
+"Royalty Rate" means two and one-half percent (2.5%).
+
+## 2. License grant
+
+Subject to your compliance with this License, each Licensor grants you a
+worldwide, non-exclusive, non-transferable, non-sublicensable license to use,
+reproduce, modify, and compile the Software, and to embed it in your Products in
+object or binary form, including in closed source Products that you Distribute to
+end users.
+
+Subject to your compliance with this License, each Licensor also grants you a
+worldwide, non-exclusive, non-transferable, royalty-free license under the patent
+claims that Licensor owns or controls that are necessarily infringed by the
+Software as provided by the Licensors, to make, use, and Distribute that Software
+as part of your Products. This patent license ends if you or your affiliate
+initiate a claim alleging that the Software infringes a patent, other than a
+defensive counterclaim made in response to a claim first brought against you.
+
+## 3. Use by your team and partners
+
+You may permit your employees, contractors, affiliates, publishers, distributors,
+platform and storefront operators, hosting providers, and other service providers
+to access, reproduce, build, test, host, port, and Distribute your Products
+containing the Software solely on your behalf and for your benefit, and not as
+independent licensees. You remain responsible for their compliance with this
+License.
+
+You may share the Software and Your Modifications in source form with your own
+employees, contractors, and affiliates who need it to develop your Products,
+provided they use it only for your benefit and are bound by confidentiality and
+use terms at least as protective as this License. You may not otherwise Distribute
+the Software in source form.
+
+## 4. Royalty-free threshold
+
+No royalty is owed for a Product unless and until that Product's lifetime Product
+Revenue exceeds the Revenue Threshold. The Revenue Threshold applies separately to
+each Product and does not renew annually.
+
+## 5. Royalty
+
+For each Product whose lifetime Product Revenue exceeds the Revenue Threshold, you
+must pay the Licensors a royalty equal to the Royalty Rate applied only to the
+portion of that Product's lifetime Product Revenue that exceeds the Revenue
+Threshold.
+
+The first USD 1,000,000 of lifetime Product Revenue for each Product is
+royalty-free. No royalty is owed on Product Revenue below that amount.
+
+For each Product whose lifetime Product Revenue exceeds the Revenue Threshold, you
+must register with the Licensors if you have not already done so, report both the
+Product Revenue received by that Product during that calendar year and that
+Product's cumulative lifetime Product Revenue, and pay royalties due within sixty
+(60) days after the end of each calendar year in which that Product receives
+additional Product Revenue. Your use remains authorized during the initial sixty
+(60) day registration period after the end of the calendar year in which the
+Product first exceeds the Revenue Threshold.
+
+No royalty payment is due for a reporting period in which the royalty that would
+otherwise be owed for a Product is less than one hundred United States dollars
+(USD 100), but unpaid amounts below that minimum carry forward and become payable
+once accrued royalties for that Product reach USD 100 or when the Product is no
+longer commercially distributed, whichever occurs first.
+
+The Licensors may instead agree in writing to an alternative paid arrangement,
+such as a flat fee or a per-seat license, on terms the Licensors publish or
+approve in writing.
+
+## 6. Payment, records, audit, and taxes
+
+All amounts are stated and payable in United States dollars, by the method the
+Licensors specify. If you earn Product Revenue in another currency, convert it to
+United States dollars using a consistent, generally accepted exchange rate
+measured at the end of the applicable calendar year. Any amount not paid when due
+bears a late charge of one percent (1%) per month, or the maximum rate permitted
+by law, whichever is lower. Except where the law requires otherwise, amounts paid
+are non-refundable. All amounts are exclusive of taxes, and you are responsible
+for all taxes on your use of the Software except taxes on a Licensor's net income.
+If the law requires you to withhold tax from a payment to a Licensor, you must
+provide that Licensor with documentation of the withholding.
+
+You agree to keep accurate records sufficient to confirm, for each Product, its
+lifetime Product Revenue, the Product Revenue it receives in each calendar year
+after it first exceeds the Revenue Threshold, the exclusions you apply, your
+advance and crowdfunding recoupment, the attribution of revenue across you and
+your affiliates, and your compliance with the anti-abuse terms of this License,
+and to retain those records for at least three (3) years after the year to which
+they relate. On reasonable prior notice, and no more than
+once per year, the Licensors or an independent accountant they engage may audit
+those records during normal business hours to verify compliance. The Licensors
+will keep the records and financial information disclosed in an audit confidential
+and use them only to verify your compliance. The Licensors bear the cost of the
+audit, unless it reveals that you understated amounts owed for the audited period
+by more than five percent (5%), in which case you bear the reasonable cost of the
+audit and must promptly pay the amounts owed.
+
+## 7. Restrictions
+
+You may not remove or alter any copyright, trademark, or license notice in the
+Software. You may not Distribute the Software itself as a standalone product, a
+software development kit, or an engine offered to others (this License covers
+shipping the Software inside your own Products only). You may not use this License
+to sublicense or relicense the Software to third parties, and any attempt to do so
+is void. You may not rent, lease, or grant a security interest in the Software. You
+may not use the Software in any way that violates applicable law or that infringes
+or misappropriates the rights of any third party.
+
+## 8. Ownership and reservation of rights
+
+As between you and the Licensors, the Licensors own all right, title, and
+interest, including all intellectual property rights, in and to the Software. As
+between you and the Licensors, you own Your Modifications and the Products you
+create, subject to the Licensors' ownership of the underlying Software they
+contain and to the terms of this License. All rights are granted by license only
+and not by sale. No rights are granted by implication, estoppel, or otherwise, and
+the Licensors reserve all rights not expressly granted in this License.
+
+## 9. Reserved
+
+Reserved.
+
+## 10. Contributing upstream (encouraged, not required)
+
+We encourage you to contribute the improvements, fixes, and features you make to
+the Software back to the upstream Azoth project, even though this License does not
+require it. Contributing upstream keeps your changes maintainable across future
+updates and strengthens the engine for everyone who relies on it. Doing so is
+entirely voluntary and is never a condition of this License or of the
+royalty-free threshold. Any contribution you choose to submit is governed by the
+Contributions terms of the Azoth Engine License and the Azoth Contributor
+License Agreement.
+
+## 11. Trademarks
+
+This License does not grant you any right to use the Licensors' names, logos, or
+trademarks, including any name under which the Licensors distribute the
+Software, except as needed to keep the
+notices in the Software intact and to make truthful, non-misleading statements
+that your Product was built with the Software.
+
+## 12. Term and termination
+
+This License applies for as long as you comply with it. It terminates
+automatically if you breach it and do not cure the breach within thirty (30) days
+of notice, or immediately if a Product's lifetime Product Revenue exceeds the
+Revenue Threshold and you do not register, report, and pay royalties for that
+Product as required by Section 5. On termination you must stop reproducing,
+modifying, and Distributing the Software in closed source Products. Copies of your Products already Distributed to end users before
+termination, and those end users' rights to use them, are not affected, and you
+may continue to provide essential security and stability patches to those end
+users for ninety (90) days after termination. Sections 1, 6, 7, 8, 11, and 13
+through 18 survive termination, along with any royalty and other payment
+obligations that accrued before it.
+
+## 13. Disclaimer of warranties
+
+Nothing in this License removes any statutory right you have that cannot be waived.
+Some jurisdictions do not allow the exclusion of certain warranties, so parts of
+this section may not apply to you, in which case those exclusions apply only to the
+extent permitted by law.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. TO THE FULLEST
+EXTENT PERMITTED BY LAW, THE LICENSORS DISCLAIM ALL WARRANTIES, EXPRESS, IMPLIED,
+OR STATUTORY, INCLUDING THE IMPLIED WARRANTIES OF MERCHANTABILITY, FITNESS FOR A
+PARTICULAR PURPOSE, TITLE, AND NONINFRINGEMENT. THE LICENSORS DO NOT WARRANT THAT
+THE SOFTWARE WILL BE UNINTERRUPTED, ERROR FREE, OR FREE OF HARMFUL COMPONENTS, AND
+YOUR USE OF THE SOFTWARE IS AT YOUR SOLE RISK.
+
+## 14. Limitation of liability
+
+TO THE FULLEST EXTENT PERMITTED BY LAW, THE LICENSORS WILL NOT BE LIABLE TO YOU
+UNDER ANY LEGAL THEORY, WHETHER IN CONTRACT, TORT (INCLUDING NEGLIGENCE), OR
+OTHERWISE, FOR ANY DAMAGES ARISING OUT OF OR RELATED TO THIS LICENSE OR THE
+SOFTWARE, INCLUDING DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL,
+EXEMPLARY, OR PUNITIVE DAMAGES AND ANY LOSS OF PROFITS OR REVENUE, EVEN IF ADVISED
+OF THE POSSIBILITY OF SUCH DAMAGES. IF AND TO THE EXTENT THE LAW DOES NOT PERMIT
+THIS EXCLUSION, THE LICENSORS' TOTAL AGGREGATE LIABILITY ARISING OUT OF OR RELATED
+TO THIS LICENSE WILL NOT EXCEED THE GREATER OF ONE THOUSAND UNITED STATES DOLLARS
+(USD 1,000) AND THE AMOUNTS YOU PAID THE LICENSORS UNDER THIS LICENSE DURING THE
+TWELVE (12) MONTHS BEFORE THE EVENT GIVING RISE TO THE LIABILITY. THESE LIMITATIONS
+ARE AN ESSENTIAL BASIS OF THIS LICENSE AND APPLY EVEN IF A REMEDY FAILS OF ITS
+ESSENTIAL PURPOSE. NOTHING IN THIS LICENSE EXCLUDES OR LIMITS LIABILITY THAT THE
+LAW DOES NOT ALLOW TO BE EXCLUDED OR LIMITED, INCLUDING LIABILITY FOR FRAUD OR
+WILLFUL INJURY.
+
+## 15. Indemnification
+
+To the extent permitted by law, you will indemnify and hold harmless each Licensor
+from and against any third-party claims, and any resulting liabilities, damages,
+losses, costs, and reasonable legal fees, arising out of or related to your
+Products, Your Modifications, or your use of the Software in breach of this
+License. This does not apply to a claim to the extent it alleges that the
+unmodified Software, as provided by the Licensors, infringes that third party's
+intellectual property rights.
+
+## 16. Governing law and dispute resolution
+
+This License is governed by the laws of the State of Ohio, United States of
+America, without regard to its conflict of laws rules, and the United Nations
+Convention on Contracts for the International Sale of Goods does not apply. You and
+the Licensors submit to the exclusive jurisdiction of the state and federal courts
+located in the State of Ohio for any dispute arising out of or related to this
+License, and each party waives any objection to venue in those courts and any
+right to a jury trial. Each party will bring disputes only in its individual
+capacity and not as a plaintiff or class member in any class or representative
+action. Any rule that an agreement is construed against its drafter does not apply
+to this License.
+
+## 17. General
+
+You represent that you have the legal capacity and authority to enter into this
+License, and that if you accept it for an entity, you are authorized to bind that
+entity. The Licensors have no obligation to provide support, maintenance, updates,
+or upgrades, and may stop offering the Software or any version of it at any time.
+Support, maintenance, consulting, custom development, service-level commitments,
+and other professional services are not included in this License and are provided
+only under a separate written agreement, if any. You may not assign this License
+without the Licensors' prior written consent,
+except that you may assign it in connection with a merger, reorganization, sale of
+all or substantially all of your assets, or transfer of the applicable Product,
+provided the assignee assumes all obligations under this License and you give the
+Licensors written notice. Any other attempt to assign is void. Each Licensor may
+assign its rights and obligations under this License. If any provision of this
+License is held unenforceable, it will be enforced to the maximum extent
+permissible and the remaining provisions will stay in full effect. The Licensors'
+failure to enforce a provision is not a waiver of it. You may not use or export the
+Software in violation of applicable export control or sanctions laws, and you
+confirm that you are not located in, or a national of, a country or on a list
+subject to those laws in a way that would prohibit your use. The Licensors may give
+notice to you at any address or account you have provided. This License, together
+with the written agreement that grants it and, for the Azoth engine, the Azoth
+Engine License, is the entire agreement between you and the Licensors on its
+subject matter and supersedes any prior understanding on it. A separate written
+agreement signed by the Licensors, or by an authorized representative acting on
+their behalf, including a custom or paid commercial license, governs over this
+License to the extent the two conflict.
+
+## 18. Licensor exemption
+
+Each Licensor is a copyright holder of the Software and is not bound by this
+License when exercising that Licensor's own rights in the Software. The Licensors
+retain the right to use, license, relicense, and distribute the Software on
+separate terms.
+
+## 19. Relationship to the Azoth Public License
+
+The Azoth libraries and tools are also available under the Azoth Public License
+Version 1.0, which allows noncommercial use only. This License is a Commercial
+License as that license defines it. Downloading, copying, installing, or using a
+library or tool under the Azoth Public License does not grant this License.
+
+This License does not authorize Military Use or License Washing, as the Azoth
+Public License defines them, training an AI System on the Software, or
+Surveillance Use, unless the written agreement that grants this License expressly
+authorizes that use. A general grant of this License or payment for another
+purpose does not supply that authorization. Licenses that third parties grant for
+their own materials are unaffected.
+
+"Surveillance Use" means using the Software to build or operate a system whose
+purpose is to monitor, track, identify, or profile people at scale without their
+knowledge or consent, including bulk interception of communications, mass
+location tracking, and identification of people by face or other biometrics in
+public spaces. It does not include anti-cheat, moderation, telemetry, analytics,
+or security features of a Product that process data about that Product's own
+users as disclosed to them.
+
+Code and other materials in which the Licensors hold rights, that the Licensors
+publish or share anywhere, and that are not released under the Azoth Public
+License are covered by Section 11.4 of that license: unless the Licensors state
+other license terms for them as that Section requires, all rights in them are
+reserved and no license is granted except by this License, a separate written
+agreement, or such express terms.
+
+To request licensing terms, contact ianpike98cs@gmail.com. An inquiry does not
+itself grant permission.

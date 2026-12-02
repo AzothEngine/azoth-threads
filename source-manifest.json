@@ -1,0 +1,198 @@
+{
+  "version": 2,
+  "files": {
+    ".github/actions/setup-build/action.yml": {
+      "sha256": "fca2f2d6b44448f629d273efdb11ca0e1f5e09950400a342a180d8c9352d1212",
+      "source": "azoth/packages/common/.github/actions/setup-build/action.yml"
+    },
+    ".github/pull_request_template.md": {
+      "sha256": "27c4e81d552332d3739d12ccef58e89b15d2678b57ebd8163be3e4974d6ff0b8",
+      "source": "azoth/packages/common/.github/pull_request_template.md"
+    },
+    ".github/scripts/cla.py": {
+      "sha256": "9ef37ffeb681523732a40866f0fc487d43d98cd00e8825456eabfe70cdbf99dd",
+      "source": ".github/scripts/cla.py"
+    },
+    ".github/workflows/ci.yml": {
+      "sha256": "abf2185d250826109ca488e536c6bddcefe51e104ec876271c652c5d84ebef2e",
+      "source": "azoth/packages/common/.github/workflows/ci.yml"
+    },
+    ".github/workflows/cla.yml": {
+      "sha256": "3d0d3205ef0fde047a7f0d2ddcb1f0d1cc8da7237cfd1be045ae3c1c010578ec",
+      "source": "azoth/packages/common/.github/workflows/cla.yml"
+    },
+    ".gitignore": {
+      "sha256": "25ca404b018e3bca3ed3f6d8d12134daaa3d292209ac818cfadc64bd210986ad",
+      "source": "azoth/packages/common/.gitignore"
+    },
+    "CLA-SIGNING.md": {
+      "sha256": "094610cc69fd6a6a915aa54c3fa1da9559644a9c24322fb7423375bcb17cf23d",
+      "source": "azoth/packages/docs/CLA-SIGNING.md"
+    },
+    "CLA.md": {
+      "sha256": "96dd3a00af6f1b2691d4c1ae7e6819ab922378060ccb8abb236696f2a97d4380",
+      "source": "azoth/packages/docs/CLA.md"
+    },
+    "CMakeLists.txt": {
+      "sha256": "e82e491ce03f5aa13a5fb02cfb26bdae094b135de0280351180a1b275361ad63",
+      "source": "azoth/packages/libs/threads/CMakeLists.txt"
+    },
+    "CONTRIBUTING.md": {
+      "sha256": "c18a93870045e6fd6f6cdfe0913a8328792a50d7e59142624ffbcde0bf947118",
+      "source": "azoth/packages/docs/CONTRIBUTING.md"
+    },
+    "LICENSE": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Commercial.txt": {
+      "sha256": "9c72ba5db9c08c477520b8c211a23819eca1961b2020cf60036596f749287831",
+      "source": "LICENSES/LicenseRef-Azoth-Commercial.txt"
+    },
+    "LICENSES/LicenseRef-Azoth-Public-1.0.txt": {
+      "sha256": "89cbbb4275accf2f2f3f6b0b4b31375bc2e8de8312724cbc35053505e44da750",
+      "source": "LICENSES/LicenseRef-Azoth-Public-1.0.txt"
+    },
+    "README.md": {
+      "sha256": "732c97eb6b42520e28a274bbc2ac0950f12dfcec46b7dc8846551819836860f1",
+      "source": "azoth/packages/libs/threads/README.md"
+    },
+    "cmake/AzothAppleLink.cmake": {
+      "sha256": "5e96831f5c60bcef96105901ba943b6f314c36f4cb5de9a8251cb20f1ecb72dd",
+      "source": "azoth/packages/cmake/AzothAppleLink.cmake"
+    },
+    "cmake/AzothApplyPatches.cmake": {
+      "sha256": "231398e8f38a1c868075c07dd2c0cd90ad6f88f9267931b588636f042b9930a3",
+      "source": "azoth/packages/cmake/AzothApplyPatches.cmake"
+    },
+    "cmake/AzothLibrary.cmake": {
+      "sha256": "994cf2793ee3fc4c9ffc48597eeefd86cc72256fdb6b573b89fb4f6109cf2873",
+      "source": "azoth/packages/cmake/AzothLibrary.cmake"
+    },
+    "cmake/AzothPublicSources.cmake": {
+      "sha256": "b9c2cece22d72f892984632a3521916ab7c83e697d4cdc09a27017413d8ed604",
+      "source": "azoth/packages/common/cmake/AzothPublicSources.cmake"
+    },
+    "cmake/Sources.cmake": {
+      "sha256": "60759134c5fdbe1830d4d0e86b0a0404aad5bfe6725ee0aaaf90ad16ceddb456",
+      "source": "azoth/packages/libs/threads/cmake/Sources.cmake"
+    },
+    "lib/include/azoth/threads/cpu_set.hpp": {
+      "sha256": "8c7264753c5cb0bf83b8cad1215b04060e5f48c546528c9d4b507657186aa1a7",
+      "source": "azoth/lib/include/azoth/threads/cpu_set.hpp"
+    },
+    "lib/include/azoth/threads/cpu_topology.hpp": {
+      "sha256": "7f63ceffe1de8338ddef23522dd4f771c401a0281a832da308bb4561f4a2913f",
+      "source": "azoth/lib/include/azoth/threads/cpu_topology.hpp"
+    },
+    "lib/include/azoth/threads/thread.hpp": {
+      "sha256": "df8ba47689d8260dcd2975769b79d62b14b2ae3425e79b550e6a733742b08ca5",
+      "source": "azoth/lib/include/azoth/threads/thread.hpp"
+    },
+    "lib/include/azoth/threads/thread_budget.hpp": {
+      "sha256": "0db8e67ec58169b6d40f1f7e6834c80267d6d6c6e6b955aac96133d85f60750d",
+      "source": "azoth/lib/include/azoth/threads/thread_budget.hpp"
+    },
+    "lib/include/azoth/threads/thread_format.hpp": {
+      "sha256": "98af5e77522131fc1d6f790bb54dafbd19c7cc5109aaab9ae6bebced0034c191",
+      "source": "azoth/lib/include/azoth/threads/thread_format.hpp"
+    },
+    "lib/pins/benchmark.cmake": {
+      "sha256": "c39686071ca98966865af51f2da972c46b4629ffcb7645731fc5fd93f263607b",
+      "source": "azoth/lib/pins/benchmark.cmake"
+    },
+    "lib/pins/googletest.cmake": {
+      "sha256": "03ed412348b8d000846a910ec99d23e651bffe0a91d50a684144b60455ac621a",
+      "source": "azoth/lib/pins/googletest.cmake"
+    },
+    "lib/pins/pinned_version.cmake": {
+      "sha256": "215890080cecd6421dbfbf4e868286ead9dab3f0712c366ff295df617fa046ea",
+      "source": "azoth/lib/pins/pinned_version.cmake"
+    },
+    "lib/src/threads/__native/cpu_topology_darwin.cpp": {
+      "sha256": "35139e49198e2ac8c5b7187fbb76e3f586c08d44ff2ac1b232699e03166d9fa0",
+      "source": "azoth/lib/src/threads/__native/cpu_topology_darwin.cpp"
+    },
+    "lib/src/threads/__native/cpu_topology_linux.cpp": {
+      "sha256": "a7e8120b3408cbdcd53801046b206e5e04287127d5ef42a9f86bbf727ac6b980",
+      "source": "azoth/lib/src/threads/__native/cpu_topology_linux.cpp"
+    },
+    "lib/src/threads/__native/cpu_topology_parse.hpp": {
+      "sha256": "8ada77fca63cf19108558d66794705ba23ff610929d0a3cc4acd2ff1bdcd756e",
+      "source": "azoth/lib/src/threads/__native/cpu_topology_parse.hpp"
+    },
+    "lib/src/threads/__native/cpu_topology_win32.cpp": {
+      "sha256": "e36db125af66debc5a8c40c4113d2a3251122cad431b92ce2fbc564754f0d11b",
+      "source": "azoth/lib/src/threads/__native/cpu_topology_win32.cpp"
+    },
+    "lib/src/threads/__native/thread_native.hpp": {
+      "sha256": "e260ed41582ffd6de83a5e90e14bb4deff0f679e0ebfd16bb757df7e59f3fd40",
+      "source": "azoth/lib/src/threads/__native/thread_native.hpp"
+    },
+    "lib/src/threads/__native/thread_posix.cpp": {
+      "sha256": "f2ed199f44fb1601c7094d199efff5cf2fd4543f56953e62d032ba983b1ae9c1",
+      "source": "azoth/lib/src/threads/__native/thread_posix.cpp"
+    },
+    "lib/src/threads/__native/thread_win32.cpp": {
+      "sha256": "080e018a7f0c204524251fcf089984cb07e0f74a27303955cad36c027ae8422d",
+      "source": "azoth/lib/src/threads/__native/thread_win32.cpp"
+    },
+    "lib/src/threads/cpu_topology.cpp": {
+      "sha256": "2ccfb66b1c47162099efc74d6ee4adc0304588500f43523c5c011d95520e1ac6",
+      "source": "azoth/lib/src/threads/cpu_topology.cpp"
+    },
+    "lib/src/threads/thread.cpp": {
+      "sha256": "13771ccd0deb64d4580ea1dc9ee42201b8e515a481fcb7cbdf2c8bd0d576c59c",
+      "source": "azoth/lib/src/threads/thread.cpp"
+    },
+    "lib/src/threads/thread_budget.cpp": {
+      "sha256": "83688f20dc1c15b330f7f3e7275d3c420ab54ada3450369548351220603aa809",
+      "source": "azoth/lib/src/threads/thread_budget.cpp"
+    },
+    "lib/src/threads/thread_format.cpp": {
+      "sha256": "2d626414b7ab99a7abb7ddb36967fa354ed76e82898a4bc4d6d9c8d25f913ea8",
+      "source": "azoth/lib/src/threads/thread_format.cpp"
+    },
+    "tests/threads/cpu_set_tests.cpp": {
+      "sha256": "715d47ec8c8cd5d99bc6138bde9b63ebaa19850f546973f04aa665ef775b1ac0",
+      "source": "azoth/tests/threads/cpu_set_tests.cpp"
+    },
+    "tests/threads/cpu_topology_tests.cpp": {
+      "sha256": "22e7b1d98b75627beb6298a2d6cfa0e57d9136d85a7fdaeb6d06a98fab05b9cb",
+      "source": "azoth/tests/threads/cpu_topology_tests.cpp"
+    },
+    "tests/threads/thread_tests.cpp": {
+      "sha256": "dafa259b9b71b644f181c2fbde7513b78ab681540c3dbf48541d0b551c0d348e",
+      "source": "azoth/tests/threads/thread_tests.cpp"
+    }
+  },
+  "build": {
+    "HEADERS": [
+      "azoth/threads/cpu_set.hpp",
+      "azoth/threads/cpu_topology.hpp",
+      "azoth/threads/thread.hpp",
+      "azoth/threads/thread_budget.hpp",
+      "azoth/threads/thread_format.hpp"
+    ],
+    "SOURCES": [
+      "threads/__native/cpu_topology_darwin.cpp",
+      "threads/__native/cpu_topology_linux.cpp",
+      "threads/__native/cpu_topology_win32.cpp",
+      "threads/__native/thread_posix.cpp",
+      "threads/__native/thread_win32.cpp",
+      "threads/cpu_topology.cpp",
+      "threads/thread.cpp",
+      "threads/thread_budget.cpp",
+      "threads/thread_format.cpp"
+    ],
+    "PRIVATE_HEADERS": [
+      "threads/__native/cpu_topology_parse.hpp",
+      "threads/__native/thread_native.hpp"
+    ],
+    "TESTS": [
+      "threads/cpu_set_tests.cpp",
+      "threads/cpu_topology_tests.cpp",
+      "threads/thread_tests.cpp"
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
+
+jobs:
+  build-and-test:
+    if: github.event.repository.visibility == 'public'
+    name: ${{ matrix.target.name }} ${{ matrix.build_type }}
+    runs-on: ${{ matrix.target.os }}
+    timeout-minutes: 45
+
+    strategy:
+      fail-fast: false
+      matrix:
+        build_type: [Debug, Release]
+        target:
+          - { name: linux-gcc14, os: ubuntu-24.04, cc: gcc-14, cxx: g++-14 }
+          - { name: linux-clang18, os: ubuntu-24.04, cc: clang-18, cxx: clang++-18 }
+          - { name: macos-appleclang, os: macos-latest }
+          - { name: windows-msvc, os: windows-2025 }
+
+    env:
+      BUILD_TYPE: ${{ matrix.build_type }}
+      CMAKE_BUILD_PARALLEL_LEVEL: 4
+      CTEST_PARALLEL_LEVEL: 4
+
+    defaults:
+      run:
+        shell: bash
+
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: ./.github/actions/setup-build
+        with:
+          cc: ${{ matrix.target.cc }}
+          cxx: ${{ matrix.target.cxx }}
+          cache-key: ci-${{ matrix.target.name }}-${{ matrix.build_type }}
+
+      - name: Configure
+        run: cmake -S . -B build -DCMAKE_BUILD_TYPE="$BUILD_TYPE"
+
+      - name: Build
+        run: cmake --build build --config "$BUILD_TYPE"
+
+      - name: Test
+        run: ctest --test-dir build -C "$BUILD_TYPE" --output-on-failure --no-tests=error
+
+      - name: Install
+        env:
+          INSTALL_PREFIX: ${{ runner.temp }}/install
+        run: cmake --install build --config "$BUILD_TYPE" --prefix "$INSTALL_PREFIX"
+
+  ci-passed:
+    name: CI passed
+    if: always() && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    needs: [build-and-test]
+    steps:
+      - name: Check the matrix result
+        env:
+          RESULT: ${{ needs.build-and-test.result }}
+        run: |
+          echo "build-and-test: $RESULT"
+          [ "$RESULT" = "success" ]

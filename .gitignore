@@ -1,0 +1,8 @@
+/out/
+/build/
+/build*/
+/cmake-build-*/
+/install/
+CMakeUserPresets.json
+.DS_Store
+.clang-format

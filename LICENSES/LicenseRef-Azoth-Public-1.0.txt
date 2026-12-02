@@ -1,0 +1,860 @@
+                             Azoth Public License
+                          Version 1.0, November 2026
+                        https://github.com/AzothEngine
+
+Copyright (c) 2026 Ian Pike.
+
+This License lets anyone use, change, and share the Work for noncommercial
+purposes. Everything built from the Work, including models trained on it, must
+be shared under this License with its source and weights. Commercial Use needs
+a separate Commercial License. Military Use and License Washing are not
+permitted. This summary is not part of the terms below.
+
+TERMS AND CONDITIONS
+
+1. DEFINITIONS.
+
+1.1 "Licensor" means Ian Pike and, after him, each person who succeeds to the
+    role of Licensor under Section 14.1. There is one Licensor at a time,
+    except that Section 14.1 says how several holders act together.
+
+1.2 "Work" means the software, source code, object code, documentation, data,
+    and other material that is made available under this License by or on
+    behalf of the Licensor, including any portion of it, however published,
+    distributed, or copied, and whether or not it carries the notice in
+    Exhibit A. Material that has been made available under this License stays
+    the Work after any transfer of its copyright or change of Licensor. The
+    Work does not include third-party materials identified as such by their
+    own license notices.
+
+1.3 "You" means an individual or legal entity that exercises any right under
+    this License, or that obtains, accesses, or uses the Work or a Derivative
+    Work. Being within this definition does not by itself mean that You have
+    accepted this License. Section 8 governs acceptance.
+
+    An "affiliate" of You is any person or entity that controls, is controlled
+    by, or is under common control with You. "Control" means the power, held
+    directly or through one or more other entities, to direct the management
+    or policies of an entity, whether through voting interests, contract, or
+    otherwise. Owning more than fifty percent of an entity's voting interests,
+    directly or through other entities, is control whether or not that power
+    is exercised. Section 14.6 governs affiliates.
+
+1.4 "Signed" means signed, by hand or by electronic signature, by a person
+    whom Section 14.3 allows to sign, on a document that meets Section 14.4
+    and, for an electronic signature, in a way that meets Section 14.5. In
+    every place, "Signed by the Licensor" means Signed.
+
+1.5 "Commercial License" means a written license agreement, Signed by the
+    Licensor, for the Work or for materials described in Section 11.4,
+    including an agreement that grants the Azoth Commercial License in
+    LICENSES/LicenseRef-Azoth-Commercial.txt. A Commercial License covers only
+    the persons, materials, and uses that it states.
+
+1.6 "AI System" means a machine learning model, or a system that includes,
+    runs, or uses one, including a neural network, generative model, large
+    language model, or automated agent driven in whole or in part by such a
+    model, wherever and however the model runs. A system that combines a
+    machine learning model with hand-written rules, search, or other logic is
+    an AI System. Software whose behavior comes solely from hand-written
+    rules, search, or other logic not learned from data, such as conventional
+    game AI, pathfinding, or behavior trees, is not.
+
+1.7 "Train" means to train, pretrain, fine-tune, retrain, adapt, or distill an
+    AI System, or otherwise to set or change what it has learned, including by
+    reinforcement learning, learning from feedback, preference optimization,
+    or evaluation used to select among versions of it during its development
+    or to improve it. Evaluating an AI System, without using the results to
+    select, develop, or change it or any later version of it, is not Training.
+    Changing only how an AI System is stored, deployed, or run, such as its
+    file format, speed, memory use, or hardware use, without changing what it
+    has learned, is not Training, and a Trained Model changed in that way is
+    still a Trained Model.
+
+1.8 "Model Weights" means the learned parameters of an AI System, including
+    its trained weights and biases, together with any adapters, learned
+    embeddings, indexes built from learned representations, and other learned
+    components or data that form part of the AI System as Trained or are
+    needed to reproduce it as Trained. They are Model Weights in any file
+    format and any arrangement, including when split across files, compressed,
+    quantized, or unable to be loaded or run on their own.
+
+1.9 "Trained Model" means any AI System, model, or set of Model Weights that
+    is Trained, in whole or in part, on the Work, on another Derivative Work,
+    or on material derived from either, including as training data, synthetic
+    training data, prompts, reference answers, tasks, environments, feedback,
+    or reward signals. It also means any model distilled from a Trained Model,
+    or Trained on the output of one in order to carry over what it learned,
+    through any number of steps. Material derived from the Work does not
+    include images, audio, or other output that a program built with the Work
+    produces at run time, unless that output reproduces, adapts, or is a
+    compiled or transformed form of the Work, or is code, documentation, or
+    data that a tool produces from the Work as its function.
+
+1.10 "License Washing" means reproducing, translating, porting, paraphrasing,
+    rewriting, summarizing into specifications or tests, or otherwise deriving
+    code, documentation, or data, directly or indirectly, from the Work or
+    from a Derivative Work, using an AI System or other automated process at
+    any step, where the purpose is to remove, avoid, or obscure this License,
+    its notices, or its obligations, or where the result is represented to
+    anyone as not derived from the Work or as free of this License. Where done
+    for that purpose or represented in that way, it includes generating a
+    functionally equivalent implementation from the Work or a Derivative Work,
+    or from specifications, summaries, tests, or other intermediate material
+    derived from either by any person or process, supplied to an AI System as
+    prompts, context, retrieval data, or reference answers. Compiling,
+    building, packaging, formatting, linting, testing, or analyzing the Work,
+    or generating code from it with a conventional tool, for a use that
+    complies with this License is not License Washing.
+
+1.11 "Derivative Work" means any of the following, whether or not it contains
+    literal text from the Work:
+
+    (a) any modification, translation, port, or adaptation of the Work, or any
+        work based on it;
+
+    (b) the whole of any program, library, game, application, tool, service,
+        or other work that contains, links with (statically or dynamically),
+        loads, or is built with any part of the Work or of another Derivative
+        Work;
+
+    (c) any Trained Model, and any output of an AI System that reproduces or
+        adapts any part of the Work or of another Derivative Work; and
+
+    (d) any code, documentation, or data produced by License Washing.
+
+    This definition sets what the terms of this License reach. It is not a
+    statement that everything within it is a derivative work under copyright
+    law, or is protected by copyright, which depends on that law and on the
+    expression the material contains. To the extent that material within (a)
+    to (d) is not a derivative work under copyright law, the obligations of
+    this License for it are contractual obligations of persons who have
+    accepted this License, and the Licensor claims no copyright in material
+    only because it falls within this definition.
+
+1.12 "Source Form" means the preferred form of a work for making changes to
+    it, including all modules it contains, the scripts, build files, and
+    configuration files used to build, install, and run it, and any interface
+    definition files. For a third-party component that the work uses
+    unmodified, that is publicly available at no charge under its own license,
+    and that neither You nor Your affiliate made, Source Form may give the
+    information needed to obtain it in place of the component itself.
+
+    For a Trained Model, Source Form also includes:
+
+    (a) the Model Weights, complete and in a form that can be loaded and run
+        with the code in (c), except as Section 4.1 allows for a third party's
+        weights;
+
+    (b) the model's architecture and configuration;
+
+    (c) the code, scripts, and other materials used to train, fine-tune,
+        build, and run the model; and
+
+    (d) a description of all of the training data used to produce the model.
+
+    The description must identify each dataset and other source of data used,
+    where it came from, how it was selected and obtained, and the training and
+    fine-tuning methods applied, and it must identify which parts of the Work
+    and of other Derivative Works were used. It need not list individual
+    training examples, and it need not include the training data itself, other
+    than the Work and Derivative Works. For a model that You Trained further
+    from a third party's model, the description of that model's earlier
+    training data need cover only what You know or its provider has made
+    public. That limit does not apply to Training that You performed.
+
+1.13 "Commercial Use" means any use primarily intended for or directed toward
+    commercial advantage or monetary compensation. Each of the following is
+    Commercial Use whether or not it meets that general test:
+
+    (a) selling, licensing, renting, or charging any fee for the Work or a
+        Derivative Work, or for access to it;
+
+    (b) using the Work or a Derivative Work in, or to make, a product or
+        service that is sold, that earns revenue through fees, subscriptions,
+        advertising, in-app purchases, paid features, sponsorship, or the sale
+        of data, or that is otherwise offered for commercial advantage,
+        including one offered at no charge;
+
+    (c) using the Work or a Derivative Work to provide paid services to
+        others, including development, consulting, hosting, and support; and
+
+    (d) use by or for a business or other organization to develop, operate, or
+        support its commercial products, services, or operations, including
+        internal use and research and development that supports them.
+
+    Voluntary donations that do not gate access to anything, and are not
+    payment for the Work, a Derivative Work, or a service, are not Commercial
+    Use, whatever the recipient spends them on. A sponsorship that gives the
+    sponsor placement, promotion, or another commercial return is not a
+    donation. A plain acknowledgment or thanks is not such a return.
+
+    Personal study, hobby projects, teaching, academic and nonprofit research,
+    published papers, blog posts, presentations, benchmarking, and the free
+    distribution of noncommercial games and applications are not Commercial
+    Use, unless they fall within (a) to (d). Any individual or legal entity,
+    whether or not organized for profit, may use the Work for purposes that
+    are not Commercial Use, subject to the rest of this License.
+
+    Preparing, testing, and submitting a contribution for inclusion in the
+    Work, for submission under the Azoth Contributor License Agreement or
+    under another agreement Signed by the Licensor, is not Commercial Use, even
+    when done by or for a business or for pay. This covers only that
+    contribution work and does not extend to any other use of the Work or of
+    a Derivative Work.
+
+1.14 "Military Use" means using the Work or a Derivative Work, in whole or in
+    part, by, for, or on behalf of any of the following, including by
+    contractors, subcontractors, and suppliers at any tier acting for them,
+    and including work funded, sponsored, or commissioned, directly or
+    indirectly and in whole or in part, by any of them:
+
+    (a) state or non-state armed forces, defense ministries, and military
+        agencies;
+
+    (b) military, national-security, and other intelligence agencies, whether
+        military or civilian;
+
+    (c) private military and security companies acting in armed or military
+        roles, paramilitary forces, and non-state armed groups;
+
+    (d) police, gendarmerie, border, customs, and immigration enforcement
+        agencies, and corrections, detention, probation, parole, and
+        prosecution agencies; and
+
+    (e) any other body, public or private, to the extent that it carries out
+        military, defense, intelligence, national-security, or law-enforcement
+        functions for a state or for a body in (a) to (d), including a
+        research laboratory, procurement authority, contractor-run facility,
+        or state-owned enterprise that does so, and any successor to a body in
+        (a) to (d).
+
+    It also means using the Work or a Derivative Work to develop, test,
+    manufacture, supply, operate, or maintain systems that are designed,
+    adapted, configured, modified, or integrated for military purposes or for
+    the purposes of any body in (a) to (e), whatever they were first designed
+    for, or that You know or have reason to know will be used for those
+    purposes, directly or through any later transfer, resale, or integration
+    into another product or system. Those systems include weapons, targeting
+    systems, military or intelligence surveillance, and military
+    infrastructure. Military Use includes combat and noncombat uses, research,
+    intelligence, training, simulation, logistics, and administration.
+
+    The Work or a general-purpose Derivative Work is not in Military Use only
+    because it could be put to such a use. Each use that this definition
+    describes is Military Use, and other uses of the same material are not.
+
+    It does not include private personal use by an individual who serves in or
+    works for a body in (a) to (e), if the use is not part of that
+    individual's professional, official, or work duties, has no direct
+    connection to that body's activities, and is not made for, funded by, or
+    on behalf of it.
+
+1.15 You have "reason to know" a fact when information available to You would
+    lead a reasonable person in Your position to conclude that the fact is
+    probably true, or when You suspect the fact and deliberately avoid
+    confirming it. It does not require You to investigate where nothing
+    available to You points to the fact.
+
+1.16 "Azoth Contributor License Agreement" means the agreement of that name
+    that the Licensor publishes with the Work for contributions to it, in the
+    version that a contributor accepted.
+
+2. GRANT OF LICENSE.
+
+2.1 Copyright license. Subject to this License, the Licensor grants You a
+    worldwide, royalty-free, non-exclusive license to use, reproduce, modify,
+    publicly display, publicly perform, and distribute the Work and Derivative
+    Works, and to prepare Derivative Works, solely for purposes that are not
+    Commercial Use, Military Use, or License Washing.
+
+2.2 Patent license. Subject to this License, the Licensor grants You a
+    worldwide, royalty-free, non-exclusive license under any patent claims the
+    Licensor can license that the Work as provided by the Licensor would
+    infringe, to make, use, and distribute the Work and Derivative Works for
+    the same purposes. If You start a legal claim that the Work infringes a
+    patent, other than a defensive counterclaim made in response to a patent
+    claim that the other party first brought against You, every license You
+    have under this License ends on the date You start it.
+
+2.3 Scope. Each grant in this Section is limited in scope so that it does not
+    extend to using, reproducing, modifying, distributing, displaying, or
+    performing the Work or a Derivative Work, or to practicing any patent
+    claim, for Commercial Use, Military Use, or License Washing, or in a way
+    that fails to meet Section 3 or Section 4. Each recipient of the Work or a
+    Derivative Work receives its license directly from the Licensor and, for a
+    contributor's own contributions under Section 3.1, from that contributor.
+    You may not sublicense or transfer Your licenses.
+
+2.4 Copies licensed. Each copy of the Work is licensed, not sold, and every
+    transfer of a copy carries this License.
+
+2.5 Term. The licenses in this Section last for as long as the copyright and
+    patent rights in the Work last, whoever owns them. Neither the Licensor
+    nor any later owner of those rights may revoke them, and they end only as
+    Section 2.2 or Section 9 provides. The Licensor may stop distributing the
+    Work, or release later versions of it on other terms, at any time, and
+    doing so does not end licenses to versions already released. Nothing in
+    this Section waives a right that applicable law does not allow to be
+    waived.
+
+3. SHARING ALIKE.
+
+3.1 Same license. You may distribute a Derivative Work, or make it available
+    to anyone other than You, only under this License, and only as a whole. By
+    doing so, You license Your own contributions to that Derivative Work to
+    every recipient, including the Licensor, under this License, and You gain
+    no power of the Licensor.
+
+    This License does not stop You from also offering, on other terms,
+    material that You alone wrote, that contains nothing copied, translated,
+    ported, rewritten, or otherwise derived from the Work or from a Derivative
+    Work that someone else made, and that is not a Trained Model. Building,
+    combining, or using that material with the Work stays subject to this
+    License. Except as this paragraph allows, for the Work and every
+    Derivative Work, You may not offer or impose any terms that add
+    restrictions to this License or limit any recipient's rights under it, and
+    any such terms are void.
+
+3.2 Source Form. Whenever You distribute a Derivative Work, or make it
+    available to anyone other than You, including by letting users interact
+    with it over a network, You must make its complete Source Form publicly
+    available under this License at no charge, through a customary means of
+    software distribution, from the time You first do so until at least twelve
+    months after You last do so. Publishing the Source Form to meet this
+    Section does not itself restart that period. You must include, with every
+    copy and in any notice that describes the work, a statement of where the
+    Source Form can be obtained.
+
+3.3 Notices. You must keep intact, in every copy of the Work and of a
+    Derivative Work, all copyright, license, and attribution notices from the
+    Work, give each recipient a copy of this License, and mark modified files
+    with a prominent notice that You changed them and the date of the change.
+    You must include the notice in Exhibit A, or a reference to it, in each
+    source file You create for a Derivative Work, or in a file where a
+    recipient would look for it. In a file that You wrote, and that contains
+    nothing copied, translated, ported, rewritten, or otherwise derived from
+    the Work or from a Derivative Work that someone else made, You may put
+    Your own copyright line in place of the Licensor's copyright line and
+    commercial licensing line. For a contribution submitted for inclusion in a
+    repository that adopts the Azoth Contributor License Agreement, the
+    repository's version-control history, which records each change, its
+    author, and its date, is the notice of change that this Section requires.
+
+3.4 Third-party materials. Third-party materials in the Work remain under
+    their own licenses. This License applies to everything else in the Work
+    and in each Derivative Work. If a third-party license, or the terms of a
+    platform or service, prevent You from meeting this Section for a
+    Derivative Work, You may not distribute it or make it available except
+    under a Commercial License.
+
+3.5 Platforms. The standard terms of a store, platform, or hosting service
+    through which You distribute a Derivative Work are not terms You impose
+    under Section 3.1, if You also make the Source Form available under
+    Section 3.2 and the terms do not stop recipients from exercising their
+    rights under this License.
+
+    A general-purpose store, platform, or hosting service that only stores,
+    distributes, or runs the Work or a Derivative Work for You, on the
+    standard terms it offers for software generally, does not accept this
+    License by doing so, despite Section 8, and needs no license of its own
+    for it. Fees it charges the person for whom it does so, for that general
+    service, and revenue it earns from its service generally, are not
+    Commercial Use of the Work by it. A fee that it charges anyone else
+    specifically for access to, or for running, the Work or the Derivative
+    Work is Commercial Use by it, and it loses the benefit of this Section 3.5
+    for that Work or Derivative Work. A service built or marketed around the
+    Work or a Derivative Work, including a managed hosting, streaming, or
+    model inference service for it, does not get the benefit of this
+    Section 3.5. Any other use that a store, platform, or service makes of the
+    Work or the Derivative Work is governed by this License.
+
+4. MODEL WEIGHTS.
+
+4.1 Open weights. You may Train an AI System on the Work or a Derivative Work
+    only for purposes that are not Commercial Use, Military Use, or License
+    Washing. Each resulting Trained Model is a Derivative Work. You must make
+    its complete Source Form, including its Model Weights, publicly available
+    under this License at no charge, through a customary means of
+    distribution, before You first use it other than to evaluate it privately,
+    before You make it or its output available to anyone else, and in any
+    event within ninety days after its Training ends. The same applies to
+    every later version of the Trained Model.
+
+    Model Weights that a third party created, as You received them before You
+    Trained them further, remain under that third party's license, unless they
+    are themselves a Trained Model. With the Trained Model, You must publish
+    them or state where anyone can obtain them at no charge. If that license
+    prevents You from publishing the Trained Model as this Section requires,
+    You may not Train on the Work or a Derivative Work using those weights.
+
+4.2 No closed training. You may not Train any AI System on the Work or a
+    Derivative Work, or supply them to another person for that purpose, unless
+    the Trained Model's Model Weights will be published as Section 4.1
+    requires. Training for Commercial Use requires a Commercial License that
+    expressly authorizes it.
+
+4.3 Procurement. You may not use, distill from, fine-tune, or distribute a
+    Trained Model, or a dataset prepared for Training one, that You know or
+    have reason to know was Trained or prepared in a way that this License
+    does not permit and that no license Signed by the Licensor authorizes, if
+    You do so in connection with the Work or to obtain the benefit of that
+    Training or preparation.
+
+4.4 Coding assistants. You may use an AI System that acts at Your direction to
+    read, explain, or debug the Work, or to help write Derivative Works, if at
+    the time of use the terms, policies, and settings that apply to Your use
+    of the AI System, taken together, do not permit its provider or any other
+    person to Train any model on the Work, or on prompts, outputs, telemetry,
+    or feedback containing or derived from it, and You do not know of any such
+    use. Retention solely for abuse monitoring, security, or legal compliance
+    does not disqualify the use. That use is not Training, and processing by
+    the provider solely to deliver it to You is part of that use.
+
+    Giving the Work or a Derivative Work, or prompts or other material
+    containing or derived from either, to an AI System when the terms,
+    policies, and settings that apply to Your use, taken together, permit such
+    Training is supplying the Work for Training under Section 4.2.
+
+4.5 Using models with the Work. Using an AI System that was not Trained on the
+    Work or a Derivative Work, for example a third-party upscaler, frame
+    generator, anti-cheat, moderation, or accessibility feature, in or
+    alongside a Derivative Work is not Training and does not make that AI
+    System a Derivative Work. Training such a feature on a program's own
+    run-time output that does not reproduce the Work is not Training on the
+    Work.
+
+5. LICENSE WASHING.
+
+You may not engage in License Washing, or authorize, direct, or assist another
+person to do so. Anything produced by License Washing is a Derivative Work
+that carries every obligation of this License, and producing it is outside
+every grant in Section 2. Nothing in this License restricts the development of
+software without use of the Work or of material derived from it, or claims
+copyright in ideas, methods, or functionality that copyright does not protect.
+
+6. MILITARY USE.
+
+No Military Use is permitted under this License. You may not engage in
+Military Use, or authorize, direct, or knowingly supply the Work, a Derivative
+Work, or any output, dataset, or model made with them to another person for
+Military Use.
+
+Disclosing the Work to the extent compelled by law or legal process, with
+notice to the Licensor where lawful, is not a breach of this License, but it
+authorizes no use by the recipient beyond the compelled purpose.
+
+The Work is commercial computer software and commercial computer software
+documentation as those terms are used in 48 C.F.R. 2.101, 12.212,
+and 227.7202, and no rights are granted under this License to any government
+agency, or to any contractor acting for one, for Military Use.
+
+7. COMMERCIAL AND OTHER SEPARATE LICENSES.
+
+7.1 Commercial Use of the Work or of a Derivative Work requires a Commercial
+    License. Military Use and License Washing require a written license,
+    separate from this License, Signed by the Licensor that expressly
+    authorizes the particular use before it begins. A general Commercial
+    License, payment for another purpose, permission to access the materials,
+    a publication, or a failure to enforce does not supply that authorization.
+
+7.2 To ask about a Commercial License, or to send the Licensor any notice or
+    certificate under this License, contact ianpike98cs@gmail.com. Once the
+    Licensor publishes a later contact at a location for notices under
+    Section 14.2, use that contact instead. A notice or certificate that You
+    send in good faith to the most recent of those contacts that You know of
+    is properly sent to the contact in this Section. The Licensor, or a person
+    acting for the Licensor, whether or not authorized under Section 14.2, may
+    give You notice in writing by any means reasonably likely to reach You,
+    and that notice is notice from the Licensor. A notice of breach must
+    describe the breach. Notice is received when it reaches You, or five days
+    after it is sent to an address that You then publish as Your contact or
+    gave the Licensor as Your contact within the prior twelve months,
+    whichever is first. An inquiry does not itself grant permission. The
+    Licensor can license only rights it owns or is authorized to license.
+
+7.3 Supply to others. You must not supply the Work, a Derivative Work, or any
+    output, dataset, model, or other material made with them to another
+    person, including an affiliate, that You know or have reason to know will
+    use it in breach of this License. On learning of such a use, You must stop
+    the supply. Making the Source Form publicly available to comply with
+    Sections 3 and 4, with this License and its notices intact, is not such a
+    supply. Operating a service on which others publish content does not
+    breach this Section through content others add, if the service prohibits
+    content whose use would breach this License and removes such content
+    promptly on learning of it.
+
+8. ACCEPTANCE.
+
+Any person who, with notice of this License, copies, modifies, distributes,
+deploys, installs, runs, or Trains on the Work or a Derivative Work accepts
+this License by doing so. So does any person who obtains, accesses, or uses
+the Work or a Derivative Work knowing of this License. An act that a
+Commercial License authorizes is governed by that Commercial License. In
+exchange for the grants in Section 2 and for the Licensor making the Work
+available to You, You agree to Sections 3 to 7 as contractual covenants, in
+addition to and without limiting their effect as conditions and limits of
+those grants, whether or not the act would otherwise require permission under
+copyright or patent law, to the extent applicable law permits. Every other
+term of this License, including Sections 9 to 14, is also a term of that
+contract.
+
+Notice includes the presence of this License, or of the Exhibit A notice, in
+or with the materials obtained, whether read by a person or by an automated
+process acting for You. An entity accepts this License only through its own
+act or that of a person acting for it within the scope of that person's role.
+
+9. TERMINATION.
+
+9.1 Except where Section 9.2 applies, if You breach this License, Your
+    licenses end automatically 30 days after the earlier of Your becoming
+    aware of the breach or receiving notice of it from the Licensor, unless
+    You cure the breach within that time. If, within three years after the
+    Licensor gave You notice of a breach under this Section 9, You breach the
+    same numbered provision again (such as Section 3.2 or Section 6), the new
+    breach cannot be cured, and Your licenses end 30 days after the earlier of
+    Your becoming aware of it or receiving notice of it from the Licensor. A
+    continuation of the first breach during its cure period is not a new
+    breach.
+
+9.2 A knowing, reckless, or grossly negligent breach of Section 4, 5, 6, or 7,
+    and knowing, reckless, or grossly negligent Commercial Use without a
+    Commercial License, ends Your licenses immediately and cannot be cured.
+
+    Any other breach of those Sections ends Your licenses 30 days after the
+    earlier of Your becoming aware of the breach or receiving notice of it
+    from the Licensor, unless within that time You stop the breach, take any
+    steps Section 9.3 requires for that breach, and certify to the Licensor in
+    writing, at the contact in Section 7.2, that You have done so. A breach
+    that was not knowing does not become knowing only because it continues
+    during that time while You work in good faith to stop it. The rule in
+    Section 9.1 for a repeated breach applies to a breach under this paragraph
+    too. No cure authorizes the earlier conduct retroactively.
+
+9.3 On any breach of Section 4, 5, or 6, within 30 days after the earlier of
+    Your becoming aware of the breach or receiving notice of it from the
+    Licensor, You must
+
+    (a) for every Trained Model made in breach that You made or control,
+        either publish its Source Form and Model Weights in the manner
+        Section 4.1 requires or destroy them,
+
+    (b) destroy every copy that You hold of anything made in breach, including
+        every dataset, index, build, and AI System output, that contains or
+        was derived from the Work or a Derivative Work, other than what You
+        publish under (a), and
+
+    (c) certify to the Licensor in writing, at the contact in Section 7.2,
+        what You did.
+
+    Where the breach was giving material to an AI System as the second
+    paragraph of Section 4.4 describes, and was not knowing, reckless, or
+    grossly negligent, (b) does not require You to destroy material that the
+    AI System helped You write, if You keep it under this License. (b) also
+    does not apply to a breach of Section 4 that was not knowing, reckless, or
+    grossly negligent, that did not involve Commercial Use, Military Use, or
+    License Washing, and that You cure by publishing under (a). You may keep
+    one sealed copy of what (b) covers, unused, solely to meet a legal duty to
+    preserve evidence. If the breach involved Commercial Use, Military Use, or
+    License Washing, You must destroy the Trained Models in (a) within the
+    same 30 days, unless the Licensor permits publication in a writing Signed
+    by the Licensor. The Licensor may agree to other steps in a writing Signed
+    by the Licensor. Publishing as this Section requires, and keeping Source
+    Form available for as long as Sections 3.2 and 4.1 require, are permitted
+    even though Your licenses have ended, except for anything this Section
+    requires You to destroy.
+
+9.4 Termination under Section 2.2 or under this Section extends to all
+    versions and later releases of the Work, and a later acceptance under
+    Section 8 does not restore Your licenses unless the Licensor reinstates
+    them in a writing Signed by the Licensor. A later acceptance by any person
+    who controls You, by any entity that You or that person controls, or by
+    any other affiliate that acts for You or at Your direction, binds that
+    person but gives it no licenses unless the Licensor reinstates them in the
+    same way. Subject to that, licenses that recipients received from the
+    Licensor, or from You for Your contributions, are not affected by Your
+    termination. Sections 1, 2.4, 3 to 7, 8, 9, 10, 11, 12, 13, and 14 survive
+    termination.
+
+10. REMEDIES.
+
+A breach of Section 3, 4, 5, 6, or 7 causes the Licensor harm that money
+damages alone may not adequately remedy, and the Licensor may seek injunctive
+relief and specific performance in addition to any other remedy.
+
+For Commercial Use without a Commercial License, Military Use, or License
+Washing, the Licensor may recover, in addition to its actual damages, the
+profits and other benefits that You or Your affiliates obtained from that use,
+to the extent applicable law permits and without counting the same amount
+twice. To show those profits the Licensor need prove only gross revenue, and
+You must prove any expenses to be deducted and any part of the profits that
+came from something other than that use. That recovery returns what the use
+gained and is not a penalty.
+
+The remedies in this Section add to, and do not replace, any other remedy that
+law provides. Where the Licensor elects statutory damages, they take the place
+of actual damages and profits as that law provides.
+
+11. LICENSOR'S RESERVED RIGHTS.
+
+11.1 Reserved rights. This License does not restrict the Licensor in
+    exercising rights it owns or independently holds in the Work, including to
+    use, modify, distribute, and separately license the Work for any purpose.
+
+11.2 No waiver by publication. The Licensor may publish, post, share,
+    demonstrate, or discuss the Work, in whole or in part, in any medium or
+    forum, including source repositories, websites, blogs, forums, social
+    media, chat services, issue trackers, talks, videos, and AI Systems it
+    uses.
+
+    Except for a license that the terms of a hosting or communication service,
+    including an AI service the Licensor uses, require the Licensor to grant
+    to that service, which extends only to hosting, storing, displaying,
+    indexing, and transmitting the materials through that service and only to
+    the extent those terms require, no such publication, and no availability
+    of the Work to the public, grants any license or permission, creates an
+    implied license, modifies or waives any term of this License, dedicates
+    the Work to the public domain, or places it under any other license. Only
+    a writing Signed by the Licensor can do so, except that the Licensor may
+    offer identified materials under another complete license, or under a
+    later version of this License, by an express statement in the publication
+    itself. Platform defaults, templates, metadata, and terms of service are
+    not such a statement.
+
+    No license to a hosting or communication service described in this Section
+    authorizes a use that Section 7.1 requires a separate license for. The
+    Work obtained through any such publication, including excerpts, snippets,
+    and examples, remains subject to this License.
+
+11.3 No waiver by inaction. A failure or delay by the Licensor to enforce any
+    term of this License is not a waiver of that term or of any other term. A
+    waiver or modification is effective only if it is in a writing Signed by
+    the Licensor, and it applies only to the instance it names. This does not
+    limit the effect that Section 13.4 gives the Azoth Contributor License
+    Agreement for a contributor's own contributions.
+
+11.4 Other published materials. Code, documentation, data, and other materials
+    in which the Licensor holds rights, that the Licensor publishes or shares
+    anywhere, and that are not the Work, are not licensed under this License.
+    Unless the Licensor expressly states other license terms for them, all
+    rights in them are reserved and no license is granted for them except by a
+    Commercial License or such express terms.
+
+    Whatever other terms the Licensor states, no use of those materials that
+    would be Military Use or License Washing if they were the Work, and no
+    Training on those materials, is permitted unless a written license,
+    separate from this License and Signed by the Licensor, expressly
+    authorizes it.
+
+    An express statement of other terms must be made in the publication itself
+    or in a writing Signed by the Licensor, and must name this Section or
+    identify the materials individually. Platform defaults, templates,
+    metadata, and terms of service are not such a statement.
+
+    No publication or availability of those materials grants any license or
+    permission, creates an implied license, dedicates them to the public
+    domain, or places them under any other license, except a license of the
+    kind Section 11.2 allows for hosting and communication services.
+
+    Except as to a person who has agreed otherwise, this Section does not
+    restrict a use that requires no permission under applicable law. This
+    Section does not affect licenses that third parties grant for their own
+    materials, and it does not apply to any portion of the Work, which remains
+    the Work wherever published, or to materials the Licensor contributes to
+    another person's project under that project's license.
+
+11.5 Reservation of text and data mining. For the purposes of Article 4(3) of
+    Directive (EU) 2019/790 and every equivalent law, the Licensor expressly
+    reserves all text and data mining of the Work and of the materials
+    described in Section 11.4, except as this License or a license Signed by
+    the Licensor permits. The Licensor also expresses this reservation in
+    machine-readable form, including through the license identifier and the
+    license notice carried in each file, and through any TDM Reservation
+    Protocol declaration, robots exclusion rule, or similar signal that the
+    Licensor publishes. Each such signal is part of this reservation. The
+    absence or failure of any signal does not narrow it.
+
+12. DISCLAIMER OF WARRANTY AND LIMITATION OF LIABILITY.
+
+THE WORK AND EACH DERIVATIVE WORK ARE PROVIDED "AS IS", WITHOUT WARRANTIES OR
+CONDITIONS OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING WARRANTIES OR CONDITIONS
+OF TITLE, NON-INFRINGEMENT, MERCHANTABILITY, AND FITNESS FOR A PARTICULAR
+PURPOSE. YOU ALONE ARE RESPONSIBLE FOR DECIDING WHETHER TO USE THEM, AND YOU
+BEAR ALL RISKS OF DOING SO.
+
+TO THE EXTENT APPLICABLE LAW ALLOWS, NEITHER THE LICENSOR NOR ANY CONTRIBUTOR
+IS LIABLE TO YOU UNDER ANY LEGAL THEORY, WHETHER TORT (INCLUDING NEGLIGENCE),
+CONTRACT, OR OTHERWISE, FOR ANY DIRECT, INDIRECT, SPECIAL, INCIDENTAL, OR
+CONSEQUENTIAL DAMAGES ARISING FROM THIS LICENSE OR FROM THE USE OF OR
+INABILITY TO USE THE WORK OR A DERIVATIVE WORK, INCLUDING LOSS OF GOODWILL,
+WORK STOPPAGE, OR COMPUTER FAILURE, EVEN IF ADVISED OF THEIR POSSIBILITY.
+
+Nothing in this License excludes or limits liability that applicable law
+prohibits excluding or limiting, including liability for fraud or willful
+injury, or limits Your liability to the Licensor under this License.
+
+13. GENERAL.
+
+13.1 Severability. If any provision of this License is held unenforceable, it
+    is severed or limited only to the extent necessary, and the rest continues
+    in effect. However, Sections 1.6 to 1.15, 2.3, and 3 to 7 are essential
+    conditions of every grant. If any part of them is held unenforceable as to
+    a use, no license is granted for that use. If any part of Section 8 is
+    held unenforceable, only that part is severed, and the grants are
+    unaffected.
+
+13.2 Governing law and venue. This License is governed by the laws of the
+    State of Ohio, United States of America, excluding its conflict-of-law
+    rules, except to the extent nonwaivable applicable law requires otherwise.
+
+    Any action relating to this License in which at least one party is a
+    citizen of, or an entity organized or registered to do business in, the
+    United States must be brought in the state or federal courts located in
+    the State of Ohio, if the court has subject-matter jurisdiction and
+    subject to nonwaivable applicable law. You consent to the personal
+    jurisdiction of those courts for such an action. The Licensor may also
+    bring an action wherever a defendant resides or has assets. The United
+    Nations Convention on Contracts for the International Sale of Goods does
+    not apply.
+
+13.3 Fees. If the Licensor prevails in an action to enforce this License or
+    the Licensor's rights in the Work, as determined by the court, the
+    Licensor may recover its reasonable attorneys' fees and costs from You, to
+    the extent applicable law permits. Otherwise each party bears its own
+    attorneys' fees and costs, except as a statute provides otherwise.
+
+13.4 Entire agreement. This License is the complete agreement concerning its
+    subject matter, subject to any Commercial License or other license Signed
+    by the Licensor, or offered as Section 11.2 allows, and, for a
+    contributor's own contributions, to the Azoth Contributor License
+    Agreement that the contributor accepted.
+
+13.5 Versions. The Licensor may publish revised versions of this License.
+    Material published under one version stays under that version unless the
+    Licensor expressly offers it under a later one and You choose to accept
+    it.
+
+13.6 Trademarks. This License grants no right to use the Licensor's names,
+    trademarks, service marks, logos, or product names, including any name
+    under which the Licensor distributes the Work, except as needed to keep
+    the notices this License requires and to describe the origin of the Work.
+    A Derivative Work that You distribute or make available must not use a
+    name under which the Licensor distributes the Work, or a confusingly
+    similar name, as its own name, and must not state or imply that the
+    Licensor endorses it or is affiliated with it. You may state truthfully
+    that it is based on or built with the Work.
+
+14. THE LICENSOR, SIGNING, AND AFFILIATES.
+
+14.1 Succession. The role of Licensor passes only together with the whole of
+    the Licensor's copyright in the Work:
+
+    (a) to the person who acquires that copyright by assignment or, other than
+        on the Licensor's death, by operation of law, or
+
+    (b) if the Licensor is an individual who dies still holding it, to the
+        executor, administrator, or other person who administers the estate,
+        and then, when that copyright vests in a person entitled to it, to
+        that person.
+
+    A person named in a will or other document does not hold the role before
+    the copyright vests in that person. If more than one person administers
+    the estate, they act for it as the law that governs the estate provides.
+
+    A person who becomes the Licensor takes the Licensor's place under this
+    License, with its rights, powers, and duties, subject to this License and
+    to the licenses and other rights that others already hold under it.
+
+    If several persons acquire or receive that copyright, the role goes to the
+    one of them whom the holders of a majority of the undivided ownership
+    interests in it choose in writing. Until they choose, they hold the role
+    only when all of them act together, and none of them may exercise a power
+    of the Licensor alone. No delay or failure in choosing affects a license
+    already granted under this License. An assignment of part of the
+    copyright, a grant of a license, including an exclusive license, or a
+    grant of a right to receive payments does not change who the Licensor is.
+
+14.2 Authorized persons. The Licensor may authorize another person to exercise
+    some or all of the Licensor's powers under this License. The authorization
+    must be in a writing Signed by the Licensor that names that person, the
+    powers given, and the Work or the part of it covered. It takes effect when
+    the Licensor publishes a notice of it at https://github.com/AzothEngine,
+    or at another location named in a writing Signed by the Licensor, and it
+    lasts until a later notice that the Licensor publishes there ends or
+    replaces it. An authorized person acts on the Licensor's behalf and has
+    only the powers that the authorization names. An authorized person may not
+    delegate, transfer, or pass on any of them unless the authorization
+    expressly allows it. The authorization transfers no copyright and no
+    ownership of the Work.
+
+    A location named later replaces the earlier one. If notices conflict, the
+    most recent one at the location then in force controls. If their order
+    cannot be determined, the notice that gives the narrower authority
+    controls until the Licensor publishes one that settles it. A notice that
+    the Licensor did not publish, or that describes an authorization not made
+    as this Section requires, gives no authority.
+
+14.3 Who may sign. A document may be Signed by the Licensor, by a person with
+    legal authority to act for the Licensor generally (an officer of an
+    entity, a guardian, or an agent under a power of attorney), or by a person
+    authorized under Section 14.2 whose stated powers include signing. An
+    authorization under Section 14.2 that gives or widens a power to sign is
+    valid only if the Licensor itself, or a person with legal authority to act
+    for the Licensor generally, signs it. A person whose only authority comes
+    from an authorization under Section 14.2 cannot give or widen a power to
+    sign.
+
+14.4 Documents. A signature makes a document Signed only if the document
+    identifies this License, the Work, or the materials it covers, and
+    expressly does at least one of the following:
+
+    (a) grants a Commercial License or another license for the Work or for
+        materials described in Section 11.4;
+
+    (b) states license terms for those materials;
+
+    (c) gives an authorization, permission, waiver, modification,
+        reinstatement, or agreement that this License refers to; or
+
+    (d) names a location or contact for notices.
+
+    The title or form of the document does not matter.
+
+14.5 Electronic signatures. An electronic signature counts only if it is made
+    by a method that the Licensor has stated or agreed to in writing, in that
+    document or elsewhere, identifies the signer, and covers the whole
+    document. A name typed into an email, chat message, issue comment, commit
+    message, or similar message is not a signature for this purpose, however
+    it is formatted. This Section governs only signatures made for the
+    Licensor. It does not govern how another person accepts an agreement with
+    the Licensor, such as the Azoth Contributor License Agreement.
+
+14.6 Affiliates. The acts and omissions of Your affiliates that relate to the
+    Work or a Derivative Work are attributed to You for purposes of this
+    License. An affiliate is a separate person from You. A grant to You under
+    this License gives an affiliate no rights, and an affiliate takes the
+    grants of this License only if it has itself accepted this License under
+    Section 8. Distributing or supplying the Work or a Derivative Work to an
+    affiliate is distributing or supplying it to a separate person.
+
+EXHIBIT A. Notice.
+
+Copyright (c) 2026 Ian Pike.
+
+Licensed under the Azoth Public License, Version 1.0 (the "License"). You may
+not use this file except in compliance with the License. You may obtain a copy
+of the License in LICENSES/LicenseRef-Azoth-Public-1.0.txt or in a LICENSE
+file at the root of the repository or package that contains this file.
+
+Unless a Commercial License covers it, copying, modifying, distributing,
+deploying, installing, or running this file, or Training an AI System on it,
+with notice of the License accepts the License as its Section 8 provides. The
+License allows noncommercial use only, requires everything built from this
+file, including trained models and their weights, to be shared under the
+License with its source, and forbids Military Use and License Washing. Text
+and data mining of this file is reserved under Section 11.5 of the License.
+
+This file is provided "AS IS", WITHOUT WARRANTY OF ANY KIND. See the License
+for the terms governing it.
+
+Commercial licensing: ianpike98cs@gmail.com.
